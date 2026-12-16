@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "country": "PT",
-  "generated_at": "2026-12-16T02:15:01+00:00",
+  "generated_at": "2026-12-16T17:07:04+00:00",
   "station_count": 488,
-  "station_count_with_price": 433,
-  "data_url": "stations-5289b578a7.json",
+  "station_count_with_price": 436,
+  "data_url": "stations-cf40ceca10.json",
   "min_app_version": "1.0.0",
   "message": null,
   "license": "ODbL-1.0",
@@ -13,20 +13,20 @@
     {
       "id": "dgeg",
       "status": "ok",
-      "station_count": 433,
-      "fetched_at": "2026-12-16T02:15:01+00:00"
+      "station_count": 436,
+      "fetched_at": "2026-12-16T17:07:04+00:00"
     },
     {
       "id": "dgeg_petrol",
       "status": "ok",
-      "station_count": 412,
-      "fetched_at": "2026-12-16T02:15:01+00:00"
+      "station_count": 415,
+      "fetched_at": "2026-12-16T17:07:04+00:00"
     },
     {
       "id": "osm",
       "status": "ok",
       "station_count": 449,
-      "fetched_at": "2026-12-16T02:15:01+00:00"
+      "fetched_at": "2026-12-16T17:07:04+00:00"
     }
   ]
 }
